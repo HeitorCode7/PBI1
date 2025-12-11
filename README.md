@@ -1,0 +1,1 @@
+Este projeto foi desenvolvido para fins de aprendizado e prática inicial em Power BI, com o objetivo de explorar conceitos fundamentais de modelagem, limpeza de dados e criação de visualizações interativas.
